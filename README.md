@@ -7,11 +7,11 @@ Now I spend most of my time building software: security tools, automation system
 ## Building
 
 - [ShadeSec](https://shadesec.com): security consulting and custom tooling that 10x's your existing teams.
-- [Control+s](https://controls.run): the reasoning layer for assessors, built at ShadeSec.
+- [Control+s](https://controls.run): turns client evidence into control assessments you can inspect, refine and explain. Built at ShadeSec for consultants and vCISO teams.
 - [CanaryGrid](https://canarygrid.shadesec.com): monitoring for data leakage across model routing and inference infrastructure, using traceable canary tokens.
 - [RapidRecap](https://rapidrecap.app): summaries of your YouTube subscription feed that analyze the actual audio and video, not just transcripts, with screenshots from key moments.
 - [deadsimpleRSS](https://deadsimplerss.com): a dead simple, blazing fast RSS reader. No algorithms, no ads, just your feeds.
-- [ExTweets](https://extweets.com): a hub for your Twitter/X accounts.
+- [ExTweets](https://extweets.com): connect your X accounts once, then control which agents can use each one and what they may do.
 - [Everett & Co.](https://everettco.xyz): the venture studio where that work compounds.
 
 ## Open source
