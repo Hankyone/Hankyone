@@ -26,4 +26,4 @@ Now I spend most of my time building software: security tools, automation system
 
 ## Elsewhere
 
-[anouar.ca](https://anouar.ca) · [LinkedIn](https://www.linkedin.com/in/anouarmansour/) · [X](https://x.com/Hankyone) · [Substack](https://substack.com/@hankyone)
+[anouar.ca](https://anouar.ca) · [LinkedIn](https://www.linkedin.com/in/anouarmansour/) · [X](https://x.com/Hankyone)
