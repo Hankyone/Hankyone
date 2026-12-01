@@ -16,7 +16,6 @@ Now I spend most of my time building software: security tools, automation system
 
 ## Open source
 
-- [OpenOutposts](https://github.com/Hankyone/OpenOutposts): control plane for coding agents running on machines you own. [openoutposts.com](https://openoutposts.com)
 - [wifi-boost](https://github.com/Hankyone/wifi-boost): macOS menu bar app that cuts Wi-Fi latency spikes by disabling AWDL.
 - [ListenToMe](https://github.com/Hankyone/ListenToMe): native macOS dictation. Press a shortcut, speak, and the words land in the app you were using.
 - [Just Be a Quitter](https://github.com/Hankyone/just-be-a-quitter): close the last window and the app quits. Like it should.
