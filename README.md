@@ -16,12 +16,14 @@ Now I spend most of my time building software: security tools, automation system
 
 ## Open source
 
+- [executor-apps](https://github.com/Hankyone/executor-apps): apps for [Executor](https://executor.sh) that your coding agent sets up for you: a chat room for your AI agents, spam rescue, iCloud Mail and calendar invitations.
 - [wifi-boost](https://github.com/Hankyone/wifi-boost): macOS menu bar app that cuts Wi-Fi latency spikes by disabling AWDL.
 - [ListenToMe](https://github.com/Hankyone/ListenToMe): native macOS dictation. Press a shortcut, speak, and the words land in the app you were using.
 - [Just Be a Quitter](https://github.com/Hankyone/just-be-a-quitter): close the last window and the app quits. Like it should.
 - [ws2yahoo](https://github.com/Hankyone/ws2yahoo): mirror your Wealthsimple trades into a Yahoo Finance portfolio. Agent-friendly CLI.
-- [ghostty-pro-plus-ultra](https://github.com/Hankyone/ghostty-pro-plus-ultra): Ghostty with vertical tabs in a sidebar.
-- [macdown-pro-plus-ultra](https://github.com/Hankyone/macdown-pro-plus-ultra): MacDown with some extras.
+- [ghostty-pro-plus-ultra](https://github.com/Hankyone/ghostty-pro-plus-ultra): Ghostty with a sidebar that groups terminals by project and shows what each coding agent is doing.
+- [Maccy Pro Plus Ultra](https://github.com/Hankyone/Maccy): the Maccy clipboard manager with better search, faster image previews and a right-click menu.
+- [macdown-pro-plus-ultra](https://github.com/Hankyone/macdown-pro-plus-ultra): MacDown with a new toolbar, and it reloads your file as soon as it changes on disk.
 
 ## Elsewhere
 
