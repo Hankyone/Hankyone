@@ -14,6 +14,10 @@ Now I spend most of my time building software: security tools, automation system
 - [ExTweets](https://extweets.com): connect your X accounts once, then control which agents can use each one and what they may do.
 - [Everett & Co.](https://everettco.xyz): the venture studio where that work compounds.
 
+## Tools
+
+- [Attack Surface Map](https://recon.shadesec.com): enter a domain and see what an attacker can learn about it from public records. Free, and it runs in your browser.
+
 ## Open source
 
 - [executor-apps](https://github.com/Hankyone/executor-apps): apps for [Executor](https://executor.sh) that your coding agent sets up for you: a chat room for your AI agents, spam rescue, iCloud Mail and calendar invitations.
