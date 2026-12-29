@@ -20,6 +20,7 @@ Now I spend most of my time building software: security tools, automation system
 
 ## Open source
 
+- [bbb](https://github.com/Hankyone/bbb): run all your AI agents side by side in one app. My version of [bb](https://github.com/get-bb/bb), with a calmer sidebar and more built in, that your own agent sets up for you.
 - [executor-apps](https://github.com/Hankyone/executor-apps): apps for [Executor](https://executor.sh) that your coding agent sets up for you: a chat room for your AI agents, spam rescue, iCloud Mail and calendar invitations.
 - [wifi-boost](https://github.com/Hankyone/wifi-boost): macOS menu bar app that cuts Wi-Fi latency spikes by disabling AWDL.
 - [ListenToMe](https://github.com/Hankyone/ListenToMe): native macOS dictation. Press a shortcut, speak, and the words land in the app you were using.
